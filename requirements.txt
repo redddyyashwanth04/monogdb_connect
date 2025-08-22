@@ -1,0 +1,10 @@
+# This is a text file
+pymongo
+pymong[srv]
+dnspython
+pandas
+numpy
+ansure
+pytest
+
+-e .
